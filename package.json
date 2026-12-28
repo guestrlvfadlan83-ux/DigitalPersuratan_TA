@@ -1,0 +1,32 @@
+{
+  "name": "simpersuratan-ormawa-pei",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@rollup/plugin-html": "^1.1.0",
+    "autoprefixer": "^10.4.21",
+    "axios": "^1.12.2",
+    "glob": "^10.4.5",
+    "postcss": "^8.5.6",
+    "sass": "1.76.0",
+    "vite": "^6.3.6"
+  },
+  "dependencies": {
+    "@iconify-json/ri": "^1.2.0",
+    "@iconify/utils": "^2.3.0",
+    "@popperjs/core": "^2.11.8",
+    "apexcharts": "~4.2.0",
+    "bootstrap": "~5.3.3",
+    "highlight.js": "~11.10.0",
+    "jquery": "~3.7.1",
+    "laravel-vite-plugin": "1.0.6",
+    "masonry-layout": "~4.2.2",
+    "node-waves": "~0.7.6",
+    "perfect-scrollbar": "~1.5.6"
+  }
+}
